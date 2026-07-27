@@ -845,15 +845,6 @@
         "winget": "MullvadVPN.MullvadVPN",
         "foss": true
     },
-    "mullvadbrowser": {
-        "category": "Browsers",
-        "choco": "na",
-        "content": "Mullvad Browser",
-        "description": "Mullvad Browser is a privacy-focused web browser, developed in partnership with the Tor Project.",
-        "link": "https://mullvad.net/browser",
-        "winget": "MullvadVPN.MullvadBrowser",
-        "foss": true
-    },
     "nomacs": {
         "category": "Multimedia Tools",
         "choco": "nomacs",
